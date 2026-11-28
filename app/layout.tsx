@@ -1,4 +1,3 @@
-// @ts-expect-error CSS is handled by Next.js, not TypeScript.
 import '@/app/ui/global.css';
 import { inter } from '@/app/ui/fonts';
 
