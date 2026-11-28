@@ -3,7 +3,8 @@
   "scripts": {
     "build": "next build",
     "dev": "next dev --turbopack",
-    "start": "next start"
+    "start": "next start",
+    "db:drop-tables": "node --env-file-if-exists=.env scripts/drop-public-tables.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
